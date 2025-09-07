@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¿Qué es una Arquitectura? Arquitectura & Arquitectura de Software</title>
+  <meta name="description" content="Breve y clara explicación sobre qué es una arquitectura y qué es la arquitectura de software, con bibliografía y recursos para profundizar." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#60a5fa;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0;
+     background:linear-gradient(180deg,#07102a 0%, #071428 100%); color:#e6eef8; line-height:1.5}
+    .container{max-width:1000px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;color:#04263b;font-weight:700;font-size:18px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:8px}
+    nav{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    a.btn{background:var(--glass);padding:8px 12px;border-radius:10px;color:var(--accent);text-decoration:none;border:1px solid rgba(255,255,255,0.03)}
+    main{margin-top:22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;margin-bottom:18px;border:1px solid rgba(255,255,255,0.03)}
+    h2{margin:0 0 8px 0}
+    ul{margin:8px 0 0 18px}
+    footer{margin-top:26px;color:var(--muted);font-size:14px}
+    @media (max-width:640px){.container{padding:16px}h1{font-size:22px}.logo{width:56px;height:56px}}
+    .bibli{font-size:14px}
+    .note{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;margin-top:12px;color:var(--muted)}
+    .kbd{background:#071832;padding:6px 8px;border-radius:6px;border:1px solid rgba(255,255,255,0.02);font-family:monospace;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">ARQ</div>
+      <div>
+        <h1>¿Qué es una Arquitectura? <small style="display:block;font-weight:400;color:var(--muted);font-size:14px">Arquitectura y arquitectura de software</small></h1>
+      </div>
+    </header>
+
+    <nav>
+      <a class="btn" href="#arquitectura">Arquitectura</a>
+      <a class="btn" href="#software">Arquitectura de software</a>
+      <a class="btn" href="#bibliografia">Bibliografía</a>
+    </nav>
+
+    <main>
+      <section id="arquitectura" class="card">
+        <h2>¿Qué es una <em>arquitectura</em>?</h2>
+        <p>En ingeniería y diseño, <strong>arquitectura</strong> se refiere a la <em>organización fundamental</em> de un sistema: sus elementos, la relación entre ellos, y los principios que guían su diseño y evolución.</p>
+        <div class="note">Esta definición aplica tanto a sistemas físicos (como edificios o puentes) como a sistemas complejos (organizaciones, procesos y sistemas informáticos).</div>
+
+        <h3 style="margin-top:12px">Puntos clave</h3>
+        <ul>
+          <li><strong>Elementos:</strong> las piezas que componen el sistema (p. ej. muros, columnas, módulos).</li>
+          <li><strong>Relaciones:</strong> cómo se conectan e interactúan esos elementos.</li>
+          <li><strong>Principios:</strong> reglas, restricciones y decisiones de diseño que justifican la forma del sistema.</li>
+        </ul>
+      </section>
+
+      <section id="software" class="card">
+        <h2>¿Qué es una <em>arquitectura de software</em>?</h2>
+        <p>La <strong>arquitectura de software</strong> es el conjunto de estructuras que permiten razonar sobre un sistema de software: componentes, relaciones entre ellos y las propiedades relevantes de ambos. Incluye decisiones estructurales que afectan la calidad y evolución del sistema.</p>
+
+        <h3 style="margin-top:12px">Por qué importa</h3>
+        <ul>
+          <li>Define límites de cambio; las decisiones arquitectónicas suelen ser costosas de modificar.</li>
+          <li>Guía la comunicación del equipo y la planificación del proyecto.</li>
+          <li>Impacta atributos no funcionales: rendimiento, seguridad, escalabilidad, mantenibilidad.</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Componentes habituales</h3>
+        <ul>
+          <li>Capas (p. ej. presentación, lógica, datos)</li>
+          <li>Servicios y microservicios</li>
+          <li>Patrones: cliente‑servidor, eventos, pipes & filters, CQRS, etc.</li>
+        </ul>
+
+        <div class="note">Para documentar una arquitectura se usan vistas (diagramas) y decisiones arquitectónicas registradas (arquitectural decision records) que explican el porqué de las opciones tomadas.</div>
+      </section>
+
+      <section id="bibliografia" class="card">
+        <h2>Bibliografía y recursos recomendados</h2>
+        <ol class="bibli">
+          <li>ISO/IEC/IEEE 42010 — <em>Systems and software engineering — Architecture description</em> (estándar que define arquitectura y descripciones arquitectónicas).</li>
+          <li>Bass, Paul Clements y Rick Kazman — <em>Software Architecture in Practice</em> (libro clásico sobre arquitectura de software).</li>
+          <li>SEI (Software Engineering Institute) — documentos y guías sobre definición y práctica en arquitectura de software.</li>
+          <li>Garlan & Shaw — trabajos fundacionales sobre patrones y estilos arquitectónicos.</li>
+          <li>Recursos en línea: artículos de universidades y guías prácticas sobre vistas arquitectónicas, ADRs y patrones.</li>
+        </ol>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
